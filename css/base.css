@@ -1,0 +1,64 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: var(--fonte-principal);
+    line-height: 1.6;
+    background-color: var(--cor-fundo-pagina);
+    color: var(--cor-texto-principal);
+}
+
+main {
+    flex: 1;
+    width: 100%;
+    max-width: var(--largura-maxima);
+    margin: var(--altura-header) auto 0;
+    padding: 16px;
+}
+
+section {
+    scroll-margin-top: calc(var(--altura-header) + 15px);
+}
+
+figcaption {
+    margin-top: 8px;
+    font-size: 0.9rem;
+    font-style: italic;
+    color: var(--cor-texto-secundario);
+}
+
+footer {
+    margin-top: auto;
+    padding: 25px 15px;
+    text-align: center;
+    background-color: var(--cor-primaria);
+    color: var(--cor-texto-claro);
+}
+
+/* Foco visível para acessibilidade (navegação por teclado) */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+label:focus-visible {
+    outline: 3px solid var(--cor-destaque);
+    outline-offset: 2px;
+}
+
+/* Utilitário para leitores de tela */
+.sr-only {
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    border: 0;
+    position: absolute;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+}
