@@ -11,9 +11,12 @@
     <meta name="author" content="Matheus Paniz">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://matheuspaniz-bot.github.io/Trabalho2_Interface/">
+    <link rel="alternate" hreflang="pt-BR" href="https://matheuspaniz-bot.github.io/Trabalho2_Interface/">
+    <link rel="alternate" hreflang="x-default" href="https://matheuspaniz-bot.github.io/Trabalho2_Interface/">
 
-    <!-- Favicon -->
+    <!-- Favicon e Apple Touch Icon -->
     <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
 
     <!-- Open Graph (Facebook, WhatsApp, LinkedIn e outras mídias sociais) -->
     <meta property="og:type" content="website">
@@ -30,6 +33,36 @@
     <meta name="twitter:title" content="Evolução na Biologia: Teoria de Darwin e Evidências">
     <meta name="twitter:description" content="Explore a Teoria da Evolução de Charles Darwin, a seleção natural, evidências fósseis e adaptações dos ecossistemas.">
     <meta name="twitter:image" content="https://matheuspaniz-bot.github.io/Trabalho2_Interface/img/darwin.jpg">
+
+    <!-- Dados Estruturados (Schema.org JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Evolução na Biologia: Teoria de Darwin e Evidências",
+      "description": "Explore a Teoria da Evolução de Charles Darwin, a seleção natural, evidências fósseis e adaptações dos ecossistemas em um guia educativo.",
+      "image": "https://matheuspaniz-bot.github.io/Trabalho2_Interface/img/darwin.jpg",
+      "author": {
+        "@type": "Person",
+        "name": "Matheus Paniz"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Evolução na Biologia",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://matheuspaniz-bot.github.io/Trabalho2_Interface/img/apple-touch-icon.png"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://matheuspaniz-bot.github.io/Trabalho2_Interface/"
+      },
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30"
+    }
+    </script>
 
     <!-- Pré-conexão e carregamento direto das fontes do Google -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -83,12 +116,12 @@
 
             <article class="artigo-conteudo">
                 <p class="introducao-texto">
-                    A evolução biológica é o processo pelo qual as populações de organismos se modificam ao longo das gerações. Esse conceito é o pilar fundamental da biologia moderna, explicando como a incrível diversidade de vida na Terra se desenvolveu a partir de um ancestral comum.
+                    A evolução biológica é o processo contínuo pelo qual as populações de organismos se modificam ao longo das gerações. Esse conceito é o pilar fundamental da biologia moderna, explicando como a imensa diversidade de vida na Terra se desenvolveu e se diversificou a partir de ancestrais comuns ao longo de bilhões de anos.
                 </p>
 
                 <h2>1. Charles Darwin e o Marco da Biologia</h2>
                 <p>
-                    Em 1859, o naturalista britânico <strong>Charles Darwin</strong> publicou sua obra-prima, <em>"A Origem das Espécies"</em>. Durante sua famosa viagem a bordo do navio <em>HMS Beagle</em>, Darwin observou a variação entre espécies em diferentes regiões, especialmente nas Ilhas Galápagos.
+                    Em 1859, o naturalista britânico <strong>Charles Darwin</strong> publicou sua obra-prima, <em>"A Origem das Espécies"</em>, propondo uma explicação científica robusta para a origem da biodiversidade. Durante sua famosa viagem de cinco anos a bordo do navio <em>HMS Beagle</em>, Darwin coletou espécimes e observou padrões de variação entre espécies em diferentes regiões da América do Sul e, especialmente, no arquipélago das Ilhas Galápagos. Ao mesmo tempo, o naturalista Alfred Russel Wallace chegou a conclusões muito semelhantes, reforçando o impacto da teoria na comunidade científica do século XIX.
                 </p>
 
                 <figure class="figura-destaque">
@@ -98,22 +131,22 @@
 
                 <h2>2. O Mecanismo da Seleção Natural</h2>
                 <p>
-                    A seleção natural é o principal mecanismo impulsionador da evolução. Ela ocorre em passos fundamentais:
+                    A seleção natural é o principal mecanismo direcional da evolução adaptativa. Ao contrário do que muitas vezes se imagina, ela não atua com um objetivo pré-definido nem cria características por necessidade; ela filtra variações já existentes na população por meio de três pilares fundamentais:
                 </p>
 
                 <h3>A. Variabilidade Individual</h3>
                 <p>
-                    Os indivíduos de uma mesma espécie apresentam pequenas variações em suas características físicas e genéticas.
+                    Os indivíduos de uma mesma espécie não são idênticos: apresentam pequenas variações em suas características físicas, fisiológicas e comportamentais, originadas principalmente por mutações aleatórias e recombinação genética.
                 </p>
 
                 <h3>B. Hereditariedade</h3>
                 <p>
-                    Grande parte dessas variações é transmitida de pais para filhos por meio do código genético.
+                    Grande parte dessas variações é herdável, ou seja, pode ser transmitida de pais para filhos ao longo das gerações por meio do material genético.
                 </p>
 
-                <h3>C. Sobrevivência do Mais Apto</h3>
+                <h3>C. Sobrevivência e Reprodução Diferencial</h3>
                 <p>
-                    Como os recursos no ambiente (alimento, espaço) são limitados, os indivíduos com variações favoráveis possuem maior chance de sobreviver e se reproduzir.
+                    Como os recursos no ambiente (alimento, água, abrigo e parceiros) são limitados, indivíduos portadores de variações favoráveis àquele habitat têm maior probabilidade de sobreviver e deixar mais descendentes férteis, aumentando gradualmente a frequência dessas características na população.
                 </p>
 
                 <figure class="figura-destaque">
@@ -121,9 +154,17 @@
                     <figcaption>Figura 2: Variação adaptativa nos bicos dos tentilhões observados nas Ilhas Galápagos.</figcaption>
                 </figure>
 
-                <h2>3. Evidências da Evolução</h2>
+                <h2>3. Principais Evidências da Evolução</h2>
                 <p>
-                    A teoria não é uma mera suposição; ela é apoiada por uma vasta quantidade de evidências científicas, incluindo registros fósseis que mostram formas intermediárias de vida, semelhanças anatômicas (estruturas homólogas) e comparações do código genético (DNA) entre diferentes organismos.
+                    A teoria evolutiva não é uma mera suposição; ela é sustentada por evidências independentes vindas de diversas áreas da ciência. Os <strong>registros fósseis</strong> preservados em rochas sedimentares documentam espécies extintas e formas de transição, como o <em>Archaeopteryx</em>, que reúne traços de répteis e aves. Já a <strong>anatomia comparada</strong> revela estruturas homólogas — órgãos com a mesma origem embrionária adaptados a funções distintas, como o braço humano e a nadadeira de uma baleia.
+                </p>
+                <p>
+                    A <strong>biologia molecular</strong> trouxe uma confirmação ainda mais precisa: todos os seres vivos compartilham o mesmo código genético baseado em DNA e RNA. Quanto mais próximas evolutivamente duas espécies são, maior é a semelhança entre suas sequências de nucleotídeos e proteínas, permitindo reconstruir árvores filogenéticas detalhadas.
+                </p>
+
+                <h2>4. A Síntese Moderna e a Especiação</h2>
+                <p>
+                    No século XX, as ideias de Darwin foram integradas à genética mendeliana, formando a chamada <strong>Síntese Evolutiva Moderna</strong> (ou Neodarwinismo). Essa integração explicou como novas espécies surgem por meio da <em>especiação</em>: quando populações de uma mesma espécie ficam isoladas geograficamente ou ecologicamente por longos períodos, acumulam diferenças genéticas sob pressões ambientais distintas até não conseguirem mais cruzar entre si e gerar descendentes férteis.
                 </p>
             </article>
         </section>
@@ -156,7 +197,7 @@
             </div>
         </section>
 
-        <!-- SEÇÃO 3 (NOVA): FORMULÁRIO EM CSS GRID DE 2 COLUNAS -->
+        <!-- SEÇÃO 3: FORMULÁRIO EM CSS GRID DE 2 COLUNAS -->
         <section id="formulario" class="secao-card secao-formulario">
             <h2 class="titulo-secao">Envie sua Observação ou Dúvida</h2>
             <p class="subtitulo-secao">Tem alguma dúvida sobre evolução ou quer registrar uma observação de campo? Preencha o formulário abaixo.</p>
@@ -200,7 +241,7 @@
             </form>
         </section>
 
-        <!-- SEÇÃO 4 (NOVA): SEGUNDA GALERIA EM CSS GRID + REFERÊNCIAS -->
+        <!-- SEÇÃO 4: SEGUNDA GALERIA EM CSS GRID + REFERÊNCIAS -->
         <section id="galeria-ecossistemas" class="secao-card secao-galeria-grid">
             <h2 class="titulo-secao">Adaptações e Ecossistemas</h2>
             <p class="subtitulo-secao">Exemplos de como diferentes espécies desenvolvem características únicas para sobreviver em seus habitats.</p>
