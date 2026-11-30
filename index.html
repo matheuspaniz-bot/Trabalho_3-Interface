@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Geral (Google) -->
+    <title>Evolução na Biologia: Teoria de Darwin e Evidências</title>
+    <meta name="description" content="Explore a Teoria da Evolução de Charles Darwin, a seleção natural, evidências fósseis e adaptações dos ecossistemas em um guia educativo.">
+    <meta name="keywords" content="evolução biológica, Charles Darwin, seleção natural, fósseis, biologia evolutiva, homologia">
+    <meta name="author" content="Matheus Paniz">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://matheuspaniz-bot.github.io/Trabalho2_Interface/">
+
+    <!-- Favicon -->
+    <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+
+    <!-- Open Graph (Facebook, WhatsApp, LinkedIn e outras mídias sociais) -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="Evolução na Biologia">
+    <meta property="og:title" content="Evolução na Biologia: Teoria de Darwin e Evidências">
+    <meta property="og:description" content="Explore a Teoria da Evolução de Charles Darwin, a seleção natural, evidências fósseis e adaptações dos ecossistemas em um guia educativo.">
+    <meta property="og:url" content="https://matheuspaniz-bot.github.io/Trabalho2_Interface/">
+    <meta property="og:image" content="https://matheuspaniz-bot.github.io/Trabalho2_Interface/img/darwin.jpg">
+    <meta property="og:image:alt" content="Retrato de Charles Darwin, autor da Teoria da Evolução">
+
+    <!-- Twitter / X Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Evolução na Biologia: Teoria de Darwin e Evidências">
+    <meta name="twitter:description" content="Explore a Teoria da Evolução de Charles Darwin, a seleção natural, evidências fósseis e adaptações dos ecossistemas.">
+    <meta name="twitter:image" content="https://matheuspaniz-bot.github.io/Trabalho2_Interface/img/darwin.jpg">
+
+    <!-- Pré-conexão e carregamento direto das fontes do Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Folhas de Estilo (Boilerplate) -->
+    <link rel="stylesheet" href="css/modern-normalize.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+    <!-- CABEÇALHO FIXO -->
+    <header class="header-fixo">
+        <div class="header-container">
+            <a href="#introducao" class="logo-link">
+                <img src="img/logo.svg" alt="Logotipo Evolução Biológica" class="logo-img" width="120" height="45">
+            </a>
+
+            <!-- Checkbox Hack para Menu Mobile sem JavaScript -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Abrir menu">
+
+            <label for="menu-toggle" class="menu-icon">
+                <span class="sr-only">Abrir menu de navegação</span>
+                <span class="linha"></span>
+                <span class="linha"></span>
+                <span class="linha"></span>
+            </label>
+
+            <!-- Menu de navegação com links para todas as seções -->
+            <nav class="nav-menu" aria-label="Navegação principal">
+                <ul>
+                    <li><a href="#introducao">Introdução</a></li>
+                    <li><a href="#galeria">Evidências</a></li>
+                    <li><a href="#formulario">Participar</a></li>
+                    <li><a href="#galeria-ecossistemas">Ecossistemas</a></li>
+                    <li><a href="#referencias">Referências</a></li>
+                    <li><a href="#rodape">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+        <!-- SEÇÃO 1: CONTEÚDO EDUCATIVO -->
+        <section id="introducao" class="secao-card secao-educativa">
+            <h1 class="titulo-principal">A Teoria da Evolução das Espécies</h1>
+
+            <article class="artigo-conteudo">
+                <p class="introducao-texto">
+                    A evolução biológica é o processo pelo qual as populações de organismos se modificam ao longo das gerações. Esse conceito é o pilar fundamental da biologia moderna, explicando como a incrível diversidade de vida na Terra se desenvolveu a partir de um ancestral comum.
+                </p>
+
+                <h2>1. Charles Darwin e o Marco da Biologia</h2>
+                <p>
+                    Em 1859, o naturalista britânico <strong>Charles Darwin</strong> publicou sua obra-prima, <em>"A Origem das Espécies"</em>. Durante sua famosa viagem a bordo do navio <em>HMS Beagle</em>, Darwin observou a variação entre espécies em diferentes regiões, especialmente nas Ilhas Galápagos.
+                </p>
+
+                <figure class="figura-destaque">
+                    <img src="img/darwin.jpg" alt="Retrato de Charles Darwin em idade avançada" class="img-responsiva" width="600" height="750" fetchpriority="high">
+                    <figcaption>Figura 1: Charles Darwin (1809–1882), autor da Teoria da Seleção Natural.</figcaption>
+                </figure>
+
+                <h2>2. O Mecanismo da Seleção Natural</h2>
+                <p>
+                    A seleção natural é o principal mecanismo impulsionador da evolução. Ela ocorre em passos fundamentais:
+                </p>
+
+                <h3>A. Variabilidade Individual</h3>
+                <p>
+                    Os indivíduos de uma mesma espécie apresentam pequenas variações em suas características físicas e genéticas.
+                </p>
+
+                <h3>B. Hereditariedade</h3>
+                <p>
+                    Grande parte dessas variações é transmitida de pais para filhos por meio do código genético.
+                </p>
+
+                <h3>C. Sobrevivência do Mais Apto</h3>
+                <p>
+                    Como os recursos no ambiente (alimento, espaço) são limitados, os indivíduos com variações favoráveis possuem maior chance de sobreviver e se reproduzir.
+                </p>
+
+                <figure class="figura-destaque">
+                    <img src="img/tentilhoes.webp" alt="Quatro espécies de tentilhões de Galápagos com diferentes formatos de bico" class="img-responsiva" width="800" height="450" loading="lazy">
+                    <figcaption>Figura 2: Variação adaptativa nos bicos dos tentilhões observados nas Ilhas Galápagos.</figcaption>
+                </figure>
+
+                <h2>3. Evidências da Evolução</h2>
+                <p>
+                    A teoria não é uma mera suposição; ela é apoiada por uma vasta quantidade de evidências científicas, incluindo registros fósseis que mostram formas intermediárias de vida, semelhanças anatômicas (estruturas homólogas) e comparações do código genético (DNA) entre diferentes organismos.
+                </p>
+            </article>
+        </section>
+
+        <!-- SEÇÃO 2: GALERIA 1 (FLEXBOX) -->
+        <section id="galeria" class="secao-card secao-galeria">
+            <h2 class="titulo-secao">Galeria de Evidências Evolutivas</h2>
+            <p class="subtitulo-secao">Exemplos práticos de homologia, fósseis e adaptações encontradas na natureza.</p>
+
+            <div class="galeria-flex">
+                <figure class="galeria-item">
+                    <img src="img/galeria-1.jpg" alt="Fóssil de Archaeopteryx preservado em rocha" class="img-galeria" width="400" height="200" loading="lazy">
+                    <figcaption class="legenda-foto">Fóssil de Archaeopteryx</figcaption>
+                </figure>
+
+                <figure class="galeria-item">
+                    <img src="img/galeria-2.jpg" alt="Tentilhões de Galápagos com bicos variados lado a lado" class="img-galeria img-ilustracao" width="400" height="200" loading="lazy">
+                    <figcaption class="legenda-foto">Tentilhões de Galápagos</figcaption>
+                </figure>
+
+                <figure class="galeria-item">
+                    <img src="img/galeria-3.jfif" alt="Comparação anatômica entre braço humano, pata de cão, asa de morcego e nadadeira de baleia" class="img-galeria img-ilustracao" width="400" height="200" loading="lazy">
+                    <figcaption class="legenda-foto">Estruturas Homólogas</figcaption>
+                </figure>
+
+                <figure class="galeria-item">
+                    <img src="img/galeria-4.jpg" alt="Mariposa camuflada sobre tronco de árvore" class="img-galeria" width="400" height="200" loading="lazy">
+                    <figcaption class="legenda-foto">Camuflagem e Adaptação</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 3 (NOVA): FORMULÁRIO EM CSS GRID DE 2 COLUNAS -->
+        <section id="formulario" class="secao-card secao-formulario">
+            <h2 class="titulo-secao">Envie sua Observação ou Dúvida</h2>
+            <p class="subtitulo-secao">Tem alguma dúvida sobre evolução ou quer registrar uma observação de campo? Preencha o formulário abaixo.</p>
+
+            <form action="#" method="post" class="form-grid">
+                <!-- Campo 1: Texto -->
+                <label for="nome">Nome Completo:</label>
+                <input type="text" id="nome" name="nome" placeholder="Ex: Maria da Silva" required autocomplete="name">
+
+                <!-- Campo 2: E-mail -->
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" placeholder="Ex: maria@email.com" required autocomplete="email">
+
+                <!-- Campo 3: Data -->
+                <label for="data-observacao">Data da Observação:</label>
+                <input type="date" id="data-observacao" name="data-observacao" required>
+
+                <!-- Campo 4: Número -->
+                <label for="idade">Idade (anos):</label>
+                <input type="number" id="idade" name="idade" min="10" max="120" placeholder="Ex: 22">
+
+                <!-- Campo 5: Select -->
+                <label for="tema">Tema de Interesse:</label>
+                <select id="tema" name="tema" required>
+                    <option value="">Selecione um tema...</option>
+                    <option value="selecao-natural">Seleção Natural</option>
+                    <option value="fosseis">Registros Fósseis</option>
+                    <option value="genetica">Genética e DNA</option>
+                    <option value="adaptacao">Adaptação e Camuflagem</option>
+                </select>
+
+                <!-- Campo 6: Textarea -->
+                <label for="mensagem">Relato ou Dúvida:</label>
+                <textarea id="mensagem" name="mensagem" rows="4" placeholder="Escreva sua mensagem ou observação biológica..." required></textarea>
+
+                <!-- Botões de ação -->
+                <div class="form-acoes">
+                    <button type="submit" class="btn-enviar">Enviar Mensagem</button>
+                    <button type="reset" class="btn-limpar">Limpar</button>
+                </div>
+            </form>
+        </section>
+
+        <!-- SEÇÃO 4 (NOVA): SEGUNDA GALERIA EM CSS GRID + REFERÊNCIAS -->
+        <section id="galeria-ecossistemas" class="secao-card secao-galeria-grid">
+            <h2 class="titulo-secao">Adaptações e Ecossistemas</h2>
+            <p class="subtitulo-secao">Exemplos de como diferentes espécies desenvolvem características únicas para sobreviver em seus habitats.</p>
+
+            <div class="galeria-grid">
+                <figure class="galeria-grid-item destaque-grid">
+                    <div class="galeria-midia">
+                        <img src="img/eco-1.jpeg" alt="Camaleão verde camuflado entre folhas de uma floresta" class="img-galeria-grid" width="800" height="450" loading="lazy">
+                    </div>
+                    <figcaption class="legenda-card">
+                        <span class="badge-eco">Floresta Tropical</span>
+                        <h3 class="titulo-card">Camuflagem Críptica</h3>
+                        <p class="desc-card">Alteração de pigmentação e padrões corporais que dificultam a detecção por predadores e presas.</p>
+                    </figcaption>
+                </figure>
+
+                <figure class="galeria-grid-item">
+                    <div class="galeria-midia">
+                        <img src="img/eco-2.jfif" alt="Cacto com espinhos sob sol forte em região árida" class="img-galeria-grid" width="400" height="450" loading="lazy">
+                    </div>
+                    <figcaption class="legenda-card">
+                        <span class="badge-eco">Deserto</span>
+                        <h3 class="titulo-card">Folhas em Espinhos</h3>
+                        <p class="desc-card">Reduzem a perda de água por transpiração e protegem o caule armazenador contra herbívoros.</p>
+                    </figcaption>
+                </figure>
+
+                <figure class="galeria-grid-item">
+                    <div class="galeria-midia">
+                        <img src="img/eco-3.webp" alt="Urso polar caminhando sobre o gelo ártico" class="img-galeria-grid" width="400" height="450" loading="lazy">
+                    </div>
+                    <figcaption class="legenda-card">
+                        <span class="badge-eco">Região Polar</span>
+                        <h3 class="titulo-card">Isolamento Térmico</h3>
+                        <p class="desc-card">Camada espessa de gordura e pelagem densa que retêm calor e camuflam o animal na neve.</p>
+                    </figcaption>
+                </figure>
+
+                <figure class="galeria-grid-item destaque-grid">
+                    <div class="galeria-midia">
+                        <img src="img/eco-4.jpg" alt="Beija-flor pairando no ar enquanto coleta néctar de uma flor tubular" class="img-galeria-grid" width="800" height="450" loading="lazy">
+                    </div>
+                    <figcaption class="legenda-card">
+                        <span class="badge-eco">Coevolução</span>
+                        <h3 class="titulo-card">Bico e Flor Tubulares</h3>
+                        <p class="desc-card">Adaptação mútua ao longo de gerações: a ave acessa o néctar profundo enquanto garante a polinização da planta.</p>
+                    </figcaption>
+                </figure>
+            </div>
+
+            <!-- REFERÊNCIAS BIBLIOGRÁFICAS -->
+            <div id="referencias" class="referencias">
+                <h3>Referências Consultadas</h3>
+                <ul>
+                    <li>DAWKINS, Richard. <em>O Maior Espetáculo da Terra: As evidências da evolução</em>. São Paulo: Companhia das Letras, 2009.</li>
+                    <li>MUSEU NACIONAL. <em>Guia de Evolução e Paleontologia</em>. Disponível em: <https://www.museunacional.ufrj.br>. Acesso em: 2026.</li>
+                    <li>WIKIMEDIA COMMONS. <em>Imagens de domínio público sobre biologia evolutiva</em>. Disponível em: <https://commons.wikimedia.org>. Acesso em: 2026.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer id="rodape">
+        <div class="footer-conteudo">
+            <p><strong>Desenvolvido por:</strong> Matheus Paniz</p>
+            <p>Disciplina: Design de Interfaces | Trabalho 3 - CSS</p>
+            <p>© 2026 - Conteúdo Estritamente Educacional</p>
+        </div>
+    </footer>
+
+</body>
+</html>
